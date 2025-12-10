@@ -1,0 +1,30 @@
+# Unsloth Fine-tuning Dependencies
+# For RTX 5070 Ti (Blackwell Architecture)
+
+# Core - Unsloth
+unsloth
+unsloth_zoo
+
+# PyTorch (will be installed by unsloth, but listed for reference)
+# torch>=2.5.0
+# torchvision
+# torchaudio
+
+# Training
+trl>=0.9.0
+transformers>=4.45.0
+datasets>=2.16.0
+accelerate>=0.30.0
+peft>=0.12.0
+
+# Quantization
+bitsandbytes>=0.44.0
+
+# Utilities
+huggingface_hub
+safetensors
+sentencepiece
+protobuf
+
+# Optional: for better performance on Blackwell
+# xformers  # May need to build from source for RTX 50 series
